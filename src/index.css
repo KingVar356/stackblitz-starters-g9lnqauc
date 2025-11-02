@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 32 60% 98%;
+    --foreground: 210 24% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 24% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 24% 16%;
+
+    --primary: 205 58% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 14 100% 70%;
+    --secondary-foreground: 0 0% 100%;
+
+    --success: 122 39% 56%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 210 10% 50%;
+
+    --accent: 32 100% 95%;
+    --accent-foreground: 210 24% 16%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 205 58% 60%;
+
+    --radius: 1rem;
+
+    --premium: 42 100% 60%;
+    --premium-foreground: 210 24% 16%;
+  }
+
+  .dark {
+    --background: 210 30% 8%;
+    --foreground: 210 20% 96%;
+
+    --card: 210 24% 12%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 210 24% 12%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 205 58% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 14 100% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --success: 122 39% 56%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 210 24% 16%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 210 24% 16%;
+    --accent-foreground: 210 20% 96%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 210 20% 96%;
+
+    --border: 210 24% 20%;
+    --input: 210 24% 20%;
+    --ring: 205 58% 60%;
+
+    --premium: 42 100% 60%;
+    --premium-foreground: 210 30% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
